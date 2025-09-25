@@ -1,0 +1,25 @@
+# @package data
+# 데이터 처리 기본 설정
+
+# Dataset
+dataset_name: movielens-1m  # Override this for different datasets
+raw_data_dir: ./data/raw
+processed_data_dir: ./data/processed
+hf_cache_dir: ./data/hf_cache
+
+# Preprocessing
+max_sequence_length: 50
+min_interactions: 5
+text_max_length: 512
+category_separator: "[SEP]"
+title_description_separator: "[SEP]"
+
+# Splits
+train_ratio: 0.8
+val_ratio: 0.1
+test_ratio: 0.1
+split_seed: 42
+
+# Data loading
+num_workers: 4
+pin_memory: true

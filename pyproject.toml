@@ -1,0 +1,47 @@
+[project]
+name = "recbase"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pypdf2>=3.0.1",
+    # CLI and Configuration
+    "typer>=0.9.0",
+    "pyyaml>=6.0.0",
+    "hydra-core>=1.3.0",
+    "omegaconf>=2.3.0",
+    # Core ML
+    "torch>=2.0.0",
+    "lightning>=2.1.0",
+    "transformers>=4.35.0",
+    "sentence-transformers>=2.2.0",
+    # Data Processing
+    "pandas>=2.0.0", # Legacy support, gradually migrating to Polars
+    "polars>=0.20.0", # High-performance DataFrame library
+    "polars[pyarrow,fsspec]>=0.20.0", # Polars with Parquet and filesystem support
+    "numpy>=1.24.0",
+    "datasets>=2.15.0",
+    "pyarrow>=12.0.0",
+    # Evaluation and Tracking
+    "scikit-learn>=1.3.0",
+    "torchmetrics>=1.2.0",
+    "wandb>=0.16.0",
+    # Utilities
+    "tqdm>=4.65.0",
+    "rich>=13.0.0",
+    "psutil>=7.1.0",
+]
+
+[project.scripts]
+recbase = "recbase.cli.main:app"
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["recbase*"]
+
+[tool.uv]
+package = true

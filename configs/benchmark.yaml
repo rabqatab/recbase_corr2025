@@ -1,0 +1,7 @@
+benchmark:
+  save_detailed_results: true
+  test_datasets:
+    example_domain:
+      items: ./data/processed/items.parquet
+      sequences: ./data/processed/sequences.parquet
+      test_interactions: ./data/processed/test_interactions.parquet

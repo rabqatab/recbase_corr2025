@@ -1,0 +1,17 @@
+# @package experiment
+# 실험 추적 기본 설정
+
+# Experiment tracking
+use_wandb: false
+wandb_project: recbase
+wandb_entity: null
+experiment_name: null
+
+# Logging
+log_level: INFO
+save_logs: true
+logs_dir: ./logs
+
+# Reproducibility
+seed: 42
+deterministic: true

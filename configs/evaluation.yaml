@@ -1,0 +1,12 @@
+evaluation:
+  batch_size: 32
+  k_values:
+  - 1
+  - 5
+  - 10
+  - 20
+  latency_runs: 10
+  measure_latency: true
+  negative_sampling_ratio: 99
+  num_candidates: 100
+  sampling_strategy: random

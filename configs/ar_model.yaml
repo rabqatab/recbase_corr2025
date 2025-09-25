@@ -1,0 +1,8 @@
+ar_model:
+  batch_size: 16
+  gradient_clip_norm: 1.0
+  learning_rate: 0.0001
+  max_sequence_length: 256
+  min_sequence_length: 5
+  num_epochs: 10
+  weight_decay: 0.01

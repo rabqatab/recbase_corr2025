@@ -1,0 +1,6 @@
+preprocessing:
+  category_separator: '[SEP]'
+  max_sequence_length: 50
+  min_interactions: 5
+  text_max_length: 512
+  title_description_separator: '[SEP]'
